@@ -1,0 +1,153 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #252525;
+}
+
+.container {
+    width: 100%;
+    max-width: 680px;
+    padding: 32px;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+}
+
+h1 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 26px;
+}
+
+label {
+    display: block;
+    margin: 14px 0 8px;
+    font-weight: 600;
+}
+
+textarea {
+    display: block;
+    width: 100%;
+    min-height: 135px;
+    padding: 14px;
+    border: 1px solid #cfd2dc;
+    border-radius: 9px;
+    font: inherit;
+    resize: vertical;
+}
+
+.language-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 10px 0 22px;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cfd2dc;
+    border-radius: 8px;
+    background: white;
+    font: inherit;
+}
+
+button {
+    border: 0;
+    border-radius: 8px;
+    padding: 13px 18px;
+    background: #586de5;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#translateBtn {
+    width: 100%;
+}
+
+button:hover {
+    filter: brightness(0.94);
+}
+
+button:disabled {
+    opacity: 0.65;
+    cursor: wait;
+}
+
+.result-section {
+    margin-top: 24px;
+}
+
+.result-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 19px;
+}
+
+.copy-button {
+    padding: 8px 14px;
+    background: #249653;
+    font-size: 14px;
+}
+
+.output {
+    min-height: 85px;
+    padding: 15px;
+    border-radius: 9px;
+    background: #f1f2f8;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+#message {
+    min-height: 22px;
+    margin-top: 12px;
+    text-align: center;
+    color: #bd3030;
+}
+
+.note {
+    margin-top: 10px;
+    text-align: center;
+    color: #777;
+    font-size: 13px;
+}
+
+@media (max-width: 520px) {
+    .container {
+        padding: 22px;
+    }
+
+    .language-row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
